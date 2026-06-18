@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Stretch</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <h1>Stretch</h1>
+        <button id="settingsButton" class="settings-button" type="button">설정</button>
+      </header>
+
+      <section id="settingsPanel" class="settings-panel" hidden>
+        <div class="setting-group">
+          <span>모드</span>
+          <div class="option-grid">
+            <button id="notificationMode" class="option-button" type="button">알림</button>
+            <button id="windowMode" class="option-button" type="button">창</button>
+          </div>
+        </div>
+        <div class="setting-group">
+          <span>테마</span>
+          <div class="option-grid">
+            <button id="lightTheme" class="option-button" type="button">라이트</button>
+            <button id="darkTheme" class="option-button" type="button">다크</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="statusCard" class="status" aria-live="polite">
+        <strong id="nextReminder">대기 중</strong>
+      </section>
+
+      <section id="settingsCard" class="settings">
+        <div class="interval-panel">
+          <div class="section-head">
+            <span>
+              <strong>알림 간격</strong>
+            </span>
+          </div>
+          <div class="time-grid">
+            <label class="time-field">
+              <input id="intervalMinutes" type="number" min="0" max="1440" inputmode="numeric" aria-label="분">
+            </label>
+            <label class="time-field">
+              <input id="intervalSeconds" type="number" min="0" max="59" inputmode="numeric" aria-label="초">
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <button id="toggleButton" class="primary" type="button">시작</button>
+      </footer>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
